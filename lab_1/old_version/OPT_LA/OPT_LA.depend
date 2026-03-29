@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1770542425 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_1\opt_la\main.c
+	"LA_LOGIC.h"
+	"SHOWINFO.h"
+	<stdio.h>
+	<stdlib.h>
+
+1770879517 c:\users\Даня\desktop\lections_3.2\ОПТ\lab_1\opt_la\information_tables.h
+
+1771068656 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_1\opt_la\information_tables.c
+	"INFORMATION_TABLES.h"
+	<stdio.h>
+	<stdlib.h>
+
+1771069449 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_1\opt_la\la_logic.c
+	"LA_LOGIC.h"
+	"INFORMATION_TABLES.h"
+	<stdio.h>
+
+1770401515 c:\users\Даня\desktop\lections_3.2\ОПТ\lab_1\opt_la\la_logic.h
+
+1770633990 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_1\opt_la\showinfo.c
+	"SHOWINFO.h"
+	"INFORMATION_TABLES.h"
+	<stdlib.h>
+	<stdio.h>
+
+1770542547 c:\users\Даня\desktop\lections_3.2\ОПТ\lab_1\opt_la\showinfo.h
+

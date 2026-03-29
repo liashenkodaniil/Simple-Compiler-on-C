@@ -1,0 +1,4 @@
+PROGRAM MYPROG ;
+BEGIN
+	SJF = 3,5 \ 10;
+END .

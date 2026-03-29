@@ -1,0 +1,106 @@
+LEXEM_STRING:
+Row   Col   Code   Lexem
+
+1     1     401    PROGRAM   
+1     9     1001   MYPROG    
+1     16    59     ;         
+2     1     403    DEFFUNC   
+3     5     1002   FUNC1     
+3     11    61     =         
+3     13    501    3         
+3     15    92     \         
+3     17    502    5         
+3     18    44     ,         
+3     19    501    3         
+3     20    59     ;         
+4     5     1003   FUNC2     
+4     11    61     =         
+4     13    503    0         
+4     14    44     ,         
+4     15    502    5         
+4     16    92     \         
+4     19    501    3         
+4     20    59     ;         
+5     1     402    BEGIN     
+6     5     1004   SJF       
+6     9     61     =         
+6     11    501    3         
+6     12    44     ,         
+6     13    502    5         
+6     15    92     \         
+6     17    504    10        
+6     19    59     ;         
+7     1     404    END       
+7     5     46     .         
+
+
+LA_ERROR_LIST:
+
+
+INFOTABLE:  --- Keywords ---
+CODE   LEXEM
+401    PROGRAM
+402    BEGIN
+403    DEFFUNC
+404    END
+
+INFOTABLE:  --- Identifiers ---
+CODE   LEXEM
+1001   MYPROG
+1002   FUNC1
+1003   FUNC2
+1004   SJF
+
+INFOTABLE:  --- Constants ---
+CODE   LEXEM
+501    3
+502    5
+503    0
+504    10
+
+INFOTABLE:  --- Singlesep ---
+CODE   LEXEM
+59     ;
+61     =
+92     \
+44     ,
+46     .
+
+
+<signal-program>
+|   <program>
+|   |   401 PROGRAM
+|   |   <procedure-identifier>
+|   |   |   <identifier>
+|   |   |   |   1001 MYPROG
+|   |   59 ;
+|   |   <block>
+|   |   |   <declarations>
+|   |   |   |   <math-function-declarations>
+|   |   |   |   |   403 DEFFUNC
+|   |   |   |   |   <function-list>
+|   |   |   |   |   |   <function>
+|   |   |   |   |   |   |   <function-identifier>
+|   |   |   |   |   |   |   |   <identifier>
+|   |   |   |   |   |   |   |   |   1002 FUNC1
+|   |   |   |   |   |   |   61 =
+|   |   |   |   |   |   |   <constant>
+|   |   |   |   |   |   |   |   501 3
+|   |   |   |   |   |   |   <function-characteristic>
+|   |   |   |   |   |   |   |   92 \
+|   |   |   |   |   |   |   |   <constant>
+|   |   |   |   |   |   |   |   |   502 5
+|   |   |   |   |   |   |   |   44 ,
+|   |   |   |   |   |   |   |   <constant>
+|   |   |   |   |   |   |   |   |   501 3
+|   |   |   |   |   |   |   59 ;
+|   |   |   |   |   |   <function>
+|   |   |   |   |   |   |   <function-identifier>
+|   |   |   |   |   |   |   |   <identifier>
+|   |   |   |   |   |   |   |   |   1003 FUNC2
+|   |   |   |   |   |   |   61 =
+|   |   |   |   |   |   |   <constant>
+|   |   |   |   |   |   |   |   503 0
+|   |   |   |   |   |   |   <function-characteristic>
+
+--- PARSER: ERROR->no '\' after constant in the mathematical expression|-->pos[4,14]

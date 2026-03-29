@@ -1,0 +1,6 @@
+PROGRAM ^^;
+DEFFUNC __ %
+	FUNC1 = 3\53;
+	FUNC2 = 5\3;
+BEGIN
+END . *

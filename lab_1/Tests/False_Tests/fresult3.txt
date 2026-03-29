@@ -1,0 +1,32 @@
+LEXEM_STRING:
+Row   Col   Code   Lexem
+
+1     1     401    PROGRAM   
+2     3     1001   B         
+
+
+ERROR_LIST:
+--- LEXER: ERROR->illegal symbol '#'; pos:[2,1]
+--- LEXER: ERROR->illegal symbol 'e'; pos:[2,4]
+--- LEXER: ERROR->illegal symbol 'g'; pos:[2,5]
+--- LEXER: ERROR->illegal symbol 'i'; pos:[2,6]
+--- LEXER: ERROR->illegal symbol 'n'; pos:[2,7]
+--- LEXER: ERROR->unclosed comm '(*'; pos:[3,5]
+
+
+INFOTABLE:  --- Keywords ---
+CODE   LEXEM
+401    PROGRAM
+402    BEGIN
+403    DEFFUNC
+404    END
+
+INFOTABLE:  --- Identifiers ---
+CODE   LEXEM
+1001   B
+
+INFOTABLE:  --- Constants ---
+CODE   LEXEM
+
+INFOTABLE:  --- Singlesep ---
+CODE   LEXEM

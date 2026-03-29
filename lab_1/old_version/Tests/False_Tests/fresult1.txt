@@ -1,0 +1,35 @@
+Row   Col   Code   Lexem
+
+3     4     501    3         
+3     6     41     )         
+
+
+ERROR_LIST:
+--- LEXER: ERROR->illegal symbol 'e'; pos:[3,1]
+--- LEXER: ERROR->illegal symbol 'w'; pos:[3,2]
+--- LEXER: ERROR->illegal symbol '$'; pos:[3,7]
+--- LEXER: ERROR->illegal symbol '$'; pos:[3,8]
+--- LEXER: ERROR->illegal symbol '$'; pos:[3,9]
+--- LEXER: ERROR->unclosed comm '(*'; pos:[3,10]
+
+
+INFOTABLE:  --- Keywords ---
+CODE   LEXEM
+401    PROGRAM
+402    BEGIN
+403    DEFFUNC
+404    END
+
+INFOTABLE:  --- Identifiers ---
+CODE   LEXEM
+
+INFOTABLE:  --- Constants ---
+CODE   LEXEM
+501    3
+
+INFOTABLE:  --- Singlesep ---
+CODE   LEXEM
+41     )
+
+INFOTABLE:  --- Muchsep ---
+CODE   LEXEM

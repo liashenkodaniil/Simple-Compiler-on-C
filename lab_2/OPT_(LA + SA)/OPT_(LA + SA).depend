@@ -1,0 +1,39 @@
+# depslib dependency file v1.0
+1773228417 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\information_tables.c
+	"INFORMATION_TABLES.h"
+	<stdio.h>
+	<stdlib.h>
+
+1773315580 c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\information_tables.h
+
+1773148713 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\main.c
+	"INFORMATION_TABLES.h"
+	"LA_LOGIC.h"
+	"SA_LOGIC.h"
+	"SHOWINFO.h"
+	<stdio.h>
+	<stdlib.h>
+
+1770401515 c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\la_logic.h
+
+1773126660 c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\sa_logic.h
+
+1773125605 c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\showinfo.h
+
+1773160981 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\la_logic.c
+	"LA_LOGIC.h"
+	"INFORMATION_TABLES.h"
+	<stdio.h>
+
+1773315535 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\showinfo.c
+	"SHOWINFO.h"
+	"INFORMATION_TABLES.h"
+	<stdlib.h>
+	<stdio.h>
+
+1773840520 source:c:\users\Даня\desktop\lections_3.2\ОПТ\lab_2\opt_(la + sa)\sa_logic.c
+	"SA_LOGIC.h"
+	"INFORMATION_TABLES.h"
+	<stdio.h>
+	<stdlib.h>
+

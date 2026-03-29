@@ -1,0 +1,44 @@
+LEXEM_STRING:
+Row   Col   Code   Lexem
+
+1     1     401    PROGRAM   
+1     9     1001   NEW       
+3     7     1002   F         
+3     9     61     =         
+3     10    301    :=        
+3     12    61     =         
+3     14    501    12        
+3     16    59     ;         
+4     1     402    BEGIN     
+5     1     404    END       
+5     5     46     .         
+
+
+ERROR_LIST:
+
+
+INFOTABLE:  --- Keywords ---
+CODE   LEXEM
+401    PROGRAM
+402    BEGIN
+403    DEFFUNC
+404    END
+
+INFOTABLE:  --- Identifiers ---
+CODE   LEXEM
+1001   NEW
+1002   F
+
+INFOTABLE:  --- Constants ---
+CODE   LEXEM
+501    12
+
+INFOTABLE:  --- Singlesep ---
+CODE   LEXEM
+61     =
+59     ;
+46     .
+
+INFOTABLE:  --- Muchsep ---
+CODE   LEXEM
+301    :=

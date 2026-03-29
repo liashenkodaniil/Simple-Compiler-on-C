@@ -1,0 +1,59 @@
+LEXEM_STRING:
+Row   Col   Code   Lexem
+
+1     1     401    PROGRAM   
+1     9     59     ;         
+2     1     403    DEFFUNC   
+3     5     1001   FUNC1     
+3     11    61     =         
+3     13    501    3         
+3     14    92     \         
+3     15    502    53        
+3     17    59     ;         
+4     5     1002   FUNC2     
+4     11    61     =         
+4     13    503    5         
+4     14    92     \         
+4     15    501    3         
+4     16    59     ;         
+5     1     402    BEGIN     
+6     1     404    END       
+6     5     46     .         
+
+
+LA_ERROR_LIST:
+
+
+INFOTABLE:  --- Keywords ---
+CODE   LEXEM
+401    PROGRAM
+402    BEGIN
+403    DEFFUNC
+404    END
+
+INFOTABLE:  --- Identifiers ---
+CODE   LEXEM
+1001   FUNC1
+1002   FUNC2
+
+INFOTABLE:  --- Constants ---
+CODE   LEXEM
+501    3
+502    53
+503    5
+
+INFOTABLE:  --- Singlesep ---
+CODE   LEXEM
+59     ;
+61     =
+92     \
+46     .
+
+
+<signal-program>
+|   <program>
+|   |   401 PROGRAM
+|   |   <procedure-identifier>
+|   |   |   <identifier>
+
+--- PARSER: ERROR->not identifier|-->pos[1,9]

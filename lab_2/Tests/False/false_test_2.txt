@@ -1,0 +1,7 @@
+PROGRAM MYPROG ;
+DEFFUNC
+	FUNC1 = 3 \ 5,3;
+	FUNC2 = 0,5\  3;
+BEGIN
+	SJF = 3,5 \ 10;
+END .

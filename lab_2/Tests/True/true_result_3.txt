@@ -1,0 +1,50 @@
+LEXEM_STRING:
+Row   Col   Code   Lexem
+
+1     1     401    PROGRAM   
+1     9     1001   MYPROG    
+1     16    59     ;         
+2     1     402    BEGIN     
+3     1     404    END       
+3     5     46     .         
+
+
+LA_ERROR_LIST:
+
+
+INFOTABLE:  --- Keywords ---
+CODE   LEXEM
+401    PROGRAM
+402    BEGIN
+403    DEFFUNC
+404    END
+
+INFOTABLE:  --- Identifiers ---
+CODE   LEXEM
+1001   MYPROG
+
+INFOTABLE:  --- Constants ---
+CODE   LEXEM
+
+INFOTABLE:  --- Singlesep ---
+CODE   LEXEM
+59     ;
+46     .
+
+
+<signal-program>
+|   <program>
+|   |   401 PROGRAM
+|   |   <procedure-identifier>
+|   |   |   <identifier>
+|   |   |   |   1001 MYPROG
+|   |   59 ;
+|   |   <block>
+|   |   |   <declarations>
+|   |   |   |   <math-function-declarations>
+|   |   |   |   |   <empty>
+|   |   |   402 BEGIN
+|   |   |   <statements-list>
+|   |   |   |   <empty>
+|   |   |   404 END
+|   |   46 .

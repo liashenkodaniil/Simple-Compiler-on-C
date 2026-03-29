@@ -1,0 +1,59 @@
+LEXEM_STRING:
+Row   Col   Code   Lexem
+
+1     1     401    PROGRAM   
+1     9     1001   MYPROG    
+2     5     403    DEFFUNC   
+3     4     1002   MYFUNC1   
+3     12    61     =         
+3     14    501    10        
+3     17    92     \         
+3     19    502    1         
+3     20    44     ,         
+3     21    503    5         
+3     22    59     ;         
+4     9     1003   MYFUNC2   
+5     5     61     =         
+5     7     504    250       
+5     11    92     \         
+5     13    505    100       
+5     17    44     ,         
+6     5     506    20        
+6     7     59     ;         
+7     1     402    BEGIN     
+8     1     404    END       
+8     5     46     .         
+
+
+ERROR_LIST:
+
+
+INFOTABLE:  --- Keywords ---
+CODE   LEXEM
+401    PROGRAM
+402    BEGIN
+403    DEFFUNC
+404    END
+
+INFOTABLE:  --- Identifiers ---
+CODE   LEXEM
+1001   MYPROG
+1002   MYFUNC1
+1003   MYFUNC2
+
+INFOTABLE:  --- Constants ---
+CODE   LEXEM
+501    10
+502    1
+503    5
+504    250
+505    100
+506    20
+
+INFOTABLE:  --- Singlesep ---
+CODE   LEXEM
+61     =
+92     \
+44     ,
+59     ;
+46     .

@@ -1,0 +1,50 @@
+LEXEM_STRING:
+Row   Col   Code   Lexem
+
+2     2     41     )         
+2     7     61     =         
+2     8     61     =         
+2     9     58     :         
+3     3     501    5         
+
+
+ERROR_LIST:
+--- LEXER: ERROR->illegal symbol '*'; pos:[1,8]
+--- LEXER: ERROR->illegal symbol '*'; pos:[2,1]
+--- LEXER: ERROR->illegal symbol '>'; pos:[2,4]
+--- LEXER: ERROR->illegal symbol '+'; pos:[2,5]
+--- LEXER: ERROR->illegal symbol '<'; pos:[2,6]
+--- LEXER: ERROR->illegal symbol '#'; pos:[3,1]
+--- LEXER: ERROR->illegal symbol 'n'; pos:[3,9]
+--- LEXER: ERROR->illegal symbol 'e'; pos:[3,10]
+--- LEXER: ERROR->illegal symbol 'w'; pos:[3,11]
+--- LEXER: ERROR->illegal symbol 'm'; pos:[3,12]
+--- LEXER: ERROR->illegal symbol 'e'; pos:[3,13]
+--- LEXER: ERROR->illegal symbol 'm'; pos:[3,14]
+--- LEXER: ERROR->illegal symbol 'b'; pos:[3,15]
+--- LEXER: ERROR->illegal symbol 'e'; pos:[3,16]
+--- LEXER: ERROR->illegal symbol 'r'; pos:[3,17]
+
+
+INFOTABLE:  --- Keywords ---
+CODE   LEXEM
+401    PROGRAM
+402    BEGIN
+403    DEFFUNC
+404    END
+
+INFOTABLE:  --- Identifiers ---
+CODE   LEXEM
+
+INFOTABLE:  --- Constants ---
+CODE   LEXEM
+501    5
+
+INFOTABLE:  --- Singlesep ---
+CODE   LEXEM
+41     )
+61     =
+58     :
+
+INFOTABLE:  --- Muchsep ---
+CODE   LEXEM

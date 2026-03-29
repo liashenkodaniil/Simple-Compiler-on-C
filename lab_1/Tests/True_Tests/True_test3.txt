@@ -1,0 +1,5 @@
+PROGRAM NEW
+(******
+****) F === 12;
+BEGIN
+END .
